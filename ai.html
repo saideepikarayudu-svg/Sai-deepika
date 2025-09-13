@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Finance Manager</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    .sidebar {
+      background: #34495e;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .sidebar h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+    .sidebar ul li {
+      margin: 12px 0;
+      padding: 8px;
+      background: #2c3e50;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .sidebar ul li:hover {
+      background: #1abc9c;
+    }
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 20px;
+      color: #2c3e50;
+    }
+    .chart-placeholder {
+      height: 150px;
+      background: #ecf0f1;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📊 Student Finance Manager</h1>
+    <p>Track expenses, predict spending, and manage budgets smartly</p>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Menu</h3>
+      <ul>
+        <li>🏷 Expense Categorization</li>
+        <li>📈 Predictive Spending</li>
+        <li>🎯 Goal Tracking</li>
+        <li>⚠ Budget Alerts</li>
+        <li>📊 Dashboard</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+      <div class="card">
+        <h2>Expense Categorization</h2>
+        <p>Automatically sort your expenses into categories like food, rent, travel, and shopping.</p>
+        <div class="chart-placeholder">[Categories Pie Chart]</div>
+      </div>
+
+      <div class="card">
+        <h2>Predictive Spending Analysis</h2>
+        <p>AI predicts your next month’s expenses based on past data.</p>
+        <div class="chart-placeholder">[Line Chart]</div>
+      </div>
+
+      <div class="card">
+        <h2>Goal Tracking</h2>
+        <p>Set savings goals and track progress easily.</p>
+        <div class="chart-placeholder">[Progress Bar]</div>
+      </div>
+
+      <div class="card">
+        <h2>Budget Alerts</h2>
+        <p>Get notified when your spending is about to exceed the budget.</p>
+        <div class="chart-placeholder">[Alert Notifications]</div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
+
+
+
